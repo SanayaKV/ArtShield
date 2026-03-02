@@ -1,7 +1,7 @@
 # ArtShield
  This simulation is designed for digital artists who want to protect their art from being scraped and reproduced by Generative AI models
  
-Demo video: https://www.youtube.com/watch?v=Blq18LMJiAc 
+Demo video: https://youtu.be/Blq18LMJiAc
 
 ## Problem Statement
 Generative AI models are continually scraping the internet, often utilizing the work of digital artists without their permission or compensation. Digital creators need a way to fight back and protect their digital sovereignty. However, true defensive cybersecurity tools require heavy GPU compute and complex machine learning libraries, making it difficult for everyday creators to understand or visualize how their art is actually being protected from AI theft.
@@ -13,9 +13,9 @@ ArtShield: GenAI Protection Simulator is an interactive educational web app desi
 To prove these defenses work, ArtShield integrates directly with the live DALL-E 3 API. By asking the generative AI to reproduce the images, the app visually demonstrates the "cat-and-mouse" game of cybersecurity: the Glazed image forces the AI to generate art in the wrong style, and the Nightshaded image causes a total conceptual collapse, proving that artists can successfully engineer vulnerabilities into AI models to protect their work.
 
 ## Links
-•	Project URL: https://artshield.streamlit.app/ 
+•	Project URL: https://artshield-glaze-nightshade.streamlit.app
 
-•	GitHub Repository: https://github.com/SanayaVerma/ArtShield 
+•	GitHub Repository: https://github.com/SanayaKV/ArtShield
 
 •	Demo Video: https://youtu.be/Blq18LMJiAc 
 
